@@ -1,0 +1,7 @@
+C:\Users\st310-02\Documents\Бердников\Задание 3\bin\Debug\Задание 3.exe.config
+C:\Users\st310-02\Documents\Бердников\Задание 3\bin\Debug\Задание 3.exe
+C:\Users\st310-02\Documents\Бердников\Задание 3\bin\Debug\Задание 3.pdb
+C:\Users\st310-02\Documents\Бердников\Задание 3\obj\Debug\Задание 3.csproj.AssemblyReference.cache
+C:\Users\st310-02\Documents\Бердников\Задание 3\obj\Debug\Задание 3.csproj.CoreCompileInputs.cache
+C:\Users\st310-02\Documents\Бердников\Задание 3\obj\Debug\Задание 3.exe
+C:\Users\st310-02\Documents\Бердников\Задание 3\obj\Debug\Задание 3.pdb
